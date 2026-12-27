@@ -19,10 +19,10 @@
                                             دولار أمريكى
                                         </td>
                                         <td class="column-width table-cell">
-                                            53.8443
+                                            53.8171
                                         </td>
                                         <td class="column-width table-cell">
-                                            53.9831
+                                            53.9557
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -30,10 +30,10 @@
                                             يورو
                                         </td>
                                         <td class="column-width table-cell">
-                                            57.5649
+                                            57.5628
                                         </td>
                                         <td class="column-width table-cell">
-                                            57.7242
+                                            57.7380
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -41,10 +41,10 @@
                                             جنيــه إسترليـنى
                                         </td>
                                         <td class="column-width table-cell">
-                                            68.8130
+                                            68.8806
                                         </td>
                                         <td class="column-width table-cell">
-                                            69.0120
+                                            69.0633
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -52,10 +52,10 @@
                                             دولار كنـدى
                                         </td>
                                         <td class="column-width table-cell">
-                                            37.4856
+                                            37.5215
                                         </td>
                                         <td class="column-width table-cell">
-                                            37.5901
+                                            37.6234
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -63,10 +63,10 @@
                                             كرون دانمركى
                                         </td>
                                         <td class="column-width table-cell">
-                                            7.7011
+                                            7.7052
                                         </td>
                                         <td class="column-width table-cell">
-                                            7.7220
+                                            7.7258
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -74,10 +74,10 @@
                                             كرون نرويجى
                                         </td>
                                         <td class="column-width table-cell">
-                                            5.4072
+                                            5.4081
                                         </td>
                                         <td class="column-width table-cell">
-                                            5.4304
+                                            5.4264
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -85,10 +85,10 @@
                                             كرون ســويدى
                                         </td>
                                         <td class="column-width table-cell">
-                                            5.1183
+                                            5.1224
                                         </td>
                                         <td class="column-width table-cell">
-                                            5.1354
+                                            5.1405
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -96,10 +96,10 @@
                                             فرنك سويسرى
                                         </td>
                                         <td class="column-width table-cell">
-                                            62.2477
+                                            62.3605
                                         </td>
                                         <td class="column-width table-cell">
-                                            62.4299
+                                            62.5284
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -107,10 +107,10 @@
                                             100 ين يابانى
                                         </td>
                                         <td class="column-width table-cell">
-                                            33.2393
+                                            33.2348
                                         </td>
                                         <td class="column-width table-cell">
-                                            33.3353
+                                            33.3225
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -118,10 +118,10 @@
                                             ريـــال سعـــودى
                                         </td>
                                         <td class="column-width table-cell">
-                                            14.3504
+                                            14.3428
                                         </td>
                                         <td class="column-width table-cell">
-                                            14.3897
+                                            14.3821
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -129,10 +129,10 @@
                                             دينــار كويتى
                                         </td>
                                         <td class="column-width table-cell">
-                                            173.6072
+                                            173.5197
                                         </td>
                                         <td class="column-width table-cell">
-                                            174.1111
+                                            174.0226
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -140,10 +140,10 @@
                                             درهم اماراتى
                                         </td>
                                         <td class="column-width table-cell">
-                                            14.6603
+                                            14.6501
                                         </td>
                                         <td class="column-width table-cell">
-                                            14.6989
+                                            14.6918
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -151,10 +151,10 @@
                                             دولار اســـترالى
                                         </td>
                                         <td class="column-width table-cell">
-                                            35.0742
+                                            35.1049
                                         </td>
                                         <td class="column-width table-cell">
-                                            35.1754
+                                            35.2007
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -162,10 +162,10 @@
                                             دينــار البحــرين
                                         </td>
                                         <td class="column-width table-cell">
-                                            142.7549
+                                            142.6829
                                         </td>
                                         <td class="column-width table-cell">
-                                            143.2370
+                                            143.1642
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -173,10 +173,10 @@
                                             ريـــال عمـــانى
                                         </td>
                                         <td class="column-width table-cell">
-                                            139.8081
+                                            139.7376
                                         </td>
                                         <td class="column-width table-cell">
-                                            140.2633
+                                            140.1921
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -184,10 +184,10 @@
                                             ريـــال قطــــرى
                                         </td>
                                         <td class="column-width table-cell">
-                                            14.7377
+                                            14.7525
                                         </td>
                                         <td class="column-width table-cell">
-                                            14.8452
+                                            14.8149
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -195,10 +195,10 @@
                                             دينـار اردنـى
                                         </td>
                                         <td class="column-width table-cell">
-                                            75.8370
+                                            75.7988
                                         </td>
                                         <td class="column-width table-cell">
-                                            76.2474
+                                            76.2086
                                         </td>
                                 </tr>
                                 <tr class="content-height">
@@ -206,10 +206,10 @@
                                             يوان صينى
                                         </td>
                                         <td class="column-width table-cell">
-                                            8.0609
+                                            8.0553
                                         </td>
                                         <td class="column-width table-cell">
-                                            8.0830
+                                            8.0762
                                         </td>
                                 </tr>
                     </tbody>
